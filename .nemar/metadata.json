@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Rapid coordination of effective learning by the human hippocampus: intracranial EEG during scene recognition with eye tracking",
-  "description": "Stereo-EEG recordings from six patients with medically refractory epilepsy performing a scene recognition memory task with concurrent EyeLink eye tracking. The dataset supports investigation of hippocampal coordination of learning and memory during gaze-contingent scene viewing. It is a lossless iEEG-BIDS re-packaging of the authors' public Zenodo release, including electrode coordinates and source data.",
-  "methods_description": "Nihon Kohden amplifier recordings at 1-2 kHz with depth electrodes (AD-TECH), converted losslessly from ASCII exports to BrainVision format. Participants studied 24 natural scenes per block and then completed a recognition test with gaze-contingent viewing. Eye movements were recorded at 500 Hz with an EyeLink 1000.",
+  "description": "Stereo-EEG recordings from six patients with medically refractory epilepsy performing a scene recognition memory task with concurrent EyeLink eye tracking. The dataset supports investigation of hippocampal coordination of learning, including theta oscillations and eye-movement-related revisitation. It is a lossless iEEG-BIDS repackaging of the authors' Zenodo release, with source data, behavioural arrays, electrode localizations and analysis code included under sourcedata.",
+  "methods_description": "Nihon Kohden amplifier recordings at 1-2 kHz with AD-TECH depth electrodes, with eye movements recorded at 500 Hz using an EyeLink 1000. Participants studied 24 natural scenes per block and then completed a gaze-contingent recognition test across eight blocks. Original ASCII exports were losslessly converted to BrainVision INT_32 format with no filtering or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,10 +63,13 @@
       "term": "eye tracking"
     },
     {
+      "term": "theta oscillations"
+    },
+    {
       "term": "episodic memory"
     },
     {
-      "term": "theta oscillations"
+      "term": "scene recognition"
     },
     {
       "term": "drug-resistant epilepsy"
@@ -158,5 +161,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "ae794cc908aa1e4c02afd895f580eb1e8e433b29bdb63a54755b274336102893"
+  "source_hash": "2eeead4f8e147c0d657ab97df69b599a945589056110ab6e4c95a94bc4b98ae4"
 }
