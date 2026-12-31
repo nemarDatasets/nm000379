@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Rapid coordination of effective learning by the human hippocampus: intracranial EEG during scene recognition with eye tracking",
-  "description": "Stereo-EEG recordings from six patients with medically refractory epilepsy performing a scene recognition memory task with concurrent EyeLink eye tracking. The dataset supports investigation of hippocampal coordination of learning, including theta oscillations and eye-movement-related revisitation. It is a lossless iEEG-BIDS repackaging of the authors' Zenodo release, with source data, behavioural arrays, electrode localizations and analysis code included under sourcedata.",
-  "methods_description": "Nihon Kohden amplifier recordings at 1-2 kHz with AD-TECH depth electrodes, with eye movements recorded at 500 Hz using an EyeLink 1000. Participants studied 24 natural scenes per block and then completed a gaze-contingent recognition test across eight blocks. Original ASCII exports were losslessly converted to BrainVision INT_32 format with no filtering or re-referencing.",
+  "description": "Stereo-EEG recordings from six patients with medically refractory epilepsy performing a scene recognition memory task with concurrent EyeLink eye tracking. The data were collected at the Northwestern Memorial Hospital Comprehensive Epilepsy Center to study how the human hippocampus rapidly coordinates effective learning. The dataset is a lossless iEEG-BIDS re-packaging of the authors' Zenodo release, with electrode MNI coordinates, behavioral and eye-tracking source data, and reconstructed event tables for some runs.",
+  "methods_description": "Nihon Kohden amplifiers recorded SEEG at 1 or 2 kHz (hardware band-pass 0.6-600 Hz) from AD-TECH depth electrodes. Participants studied 24 natural scenes per block and then completed a gaze-contingent recognition test, with eye movements recorded at 500 Hz using an EyeLink 1000. Nihon Kohden ASCII exports were converted losslessly to BrainVision INT_32 format with no filtering or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,13 +63,13 @@
       "term": "eye tracking"
     },
     {
-      "term": "theta oscillations"
-    },
-    {
       "term": "episodic memory"
     },
     {
       "term": "scene recognition"
+    },
+    {
+      "term": "theta oscillations"
     },
     {
       "term": "drug-resistant epilepsy"
@@ -122,6 +122,7 @@
   ],
   "formats": [
     ".b2zen_unzipped",
+    ".bidsignore",
     ".class",
     ".cpp",
     ".csv",
@@ -153,13 +154,13 @@
     ".pdf",
     ".plist",
     ".png",
+    ".py",
     ".rtf",
     ".tsv",
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "2eeead4f8e147c0d657ab97df69b599a945589056110ab6e4c95a94bc4b98ae4"
+  "source_hash": "0063568f524e28609c82697b92d336b770f8a3acc39a84c2df0e6236c00d25f9"
 }
